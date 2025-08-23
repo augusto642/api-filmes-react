@@ -1,4 +1,3 @@
-// src/components/Loading.jsx
 import './Loading.css';
 
 const Loading = () => {

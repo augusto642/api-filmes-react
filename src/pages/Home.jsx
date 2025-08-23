@@ -1,4 +1,3 @@
-// src/pages/Home.jsx
 import { useEffect, useState } from "react";
 import FilmesGrid from "../components/FilmesGrid";
 import Loading from "../components/Loading";
@@ -42,7 +41,7 @@ const Home = () => {
 
   return (
     <div className="container">
-      <h2 className="title">Melhores filmes:</h2>
+      <h1 className="title">MELHORES FILMES</h1>
       <div className="filmes-container">
         {topMovies.length > 0 &&
           topMovies.map((filme) => <FilmesGrid key={filme.id} filme={filme} />)}

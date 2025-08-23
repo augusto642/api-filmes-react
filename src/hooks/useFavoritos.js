@@ -1,7 +1,5 @@
-// src/hooks/useFavoritos.js
 import { useState, useEffect } from 'react';
 
-// ALTERE O NOME DA FUNÇÃO AQUI
 export const useFavoritos = () => {
   const [favorites, setFavorites] = useState([]);
 
@@ -35,6 +33,5 @@ export const useFavoritos = () => {
     return favorites.some((fav) => fav.id === filmeId);
   };
 
-  // O nome aqui também deve corresponder
   return { favorites, addFavorite, removeFavorite, isFavorite };
 };

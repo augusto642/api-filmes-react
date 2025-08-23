@@ -1,4 +1,3 @@
-// src/components/Paginacao.jsx
 import './Paginacao.css';
 
 const Paginacao = ({ currentPage, totalPages, onPageChange }) => {

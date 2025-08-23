@@ -1,14 +1,15 @@
-/* src/components/Paginacao.css */
 .pagination {
   display: flex;
   justify-content: center;
   align-items: center;
-  margin: 2rem 0;
+  margin-top: 4rem;
   color: white;
 }
 
 .pagination button {
-  background-color: #f7d354;
+  background-color: #f5f5f1; 
+; 
+;
   border: none;
   color: #000;
   padding: 0.5rem 1rem;
@@ -19,7 +20,9 @@
 }
 
 .pagination button:hover:not(:disabled) {
-  background-color: #b8930c;
+  background-color:#e50914; 
+; 
+;
 }
 
 .pagination button:disabled {

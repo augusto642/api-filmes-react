@@ -1,13 +1,93 @@
-/* ... (estilos existentes) */
-
-.error-message {
-  color: red;
-  text-align: center;
-  margin-top: 2rem;
+.filme-page-container {
+  padding: 1.5rem;
+  max-width: 1200px;
+  margin-top: 4rem;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: auto;
 }
 
-.info-cast {
-  margin-top: 1.5rem;
+.filme-content {
+  display: flex;
+  flex-direction: row;
+  gap: 3rem;
+  background-color: var(--card-background);
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.filme-poster {
+  flex: 1; 
+}
+
+.filme-poster img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 8px;
+}
+
+.filme-details {
+  flex: 2; 
+  display: flex;
+  flex-direction: column;
+}
+
+.filme-details h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.tagline {
+  font-style: italic;
+  color: #aaa;
+  margin-bottom: 2rem;
+}
+
+.info-section {
+  margin-bottom: 2rem;
+}
+
+.info-section h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--primary-color);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.info-section p {
+  line-height: 1.6;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  margin-bottom: 2rem;
+}
+
+.info {
+  background-color: #333;
+  padding: 1rem;
+  border-radius: 5px;
+}
+
+.info h3 {
+  font-size: 1rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.info p {
+  font-size: 0.9rem;
+}
+
+.info svg {
+  color: var(--primary-color);
 }
 
 .cast-container {
@@ -19,9 +99,19 @@
 
 .actor-card {
   background-color: #333;
-  padding: 0.5rem;
+  padding: 1rem;
   border-radius: 4px;
-  min-width: 120px;
+  min-width: 150px;
   text-align: center;
 }
 
+.actor-card .character-name {
+  font-size: 0.8rem;
+  color: #ccc;
+}
+
+.error-message {
+  color: var(--primary-color);
+  text-align: center;
+  margin-top: 2rem;
+}

@@ -4,17 +4,32 @@
   padding: 0;
   box-sizing: border-box;
 }
+/* src/index.css */
+* {
+  font-family: Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #e50914; 
+  --secondary-color: #f5f5f1; 
+  --background-color: #141414;
+  --card-background: #222;
+}
 
 body {
-  background-color: #000;
+  background-color: var(--background-color);
+  color: var(--secondary-color);
 }
 
 a {
   text-decoration: none;
-  color: #f7d354;
-  transition: 0.5s;
+  color: var(--primary-color);
+  transition: 0.3s;
 }
 
 a:hover {
-  color: #b8930c;
+  filter: brightness(0.8);
 }

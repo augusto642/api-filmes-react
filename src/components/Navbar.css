@@ -2,20 +2,27 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: #222;
-  padding: 1rem 2rem;
+  background: var(--primary-color);
+  padding: 2rem 2rem;
 }
 
 #navbar h2 a {
-  color: #fff;
+  color: var(--secondary-color);
   text-decoration: none;
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+#navbar a {
+  color: var(--secondary-color);
 }
 
 #navbar form {
   display: flex;
+  margin-left: 1rem;
   align-items: center;
   gap: 0.5rem;
 }
@@ -23,16 +30,24 @@
 #navbar input {
   padding: 0.5rem;
   border-radius: 4px;
-  border: none;
+  width: 250px;
+  border: 1px solid #444;
+  background-color: #333;
+  color: var(--secondary-color);
 }
 
 #navbar button {
-  background: #f7b32b;
+   background: var(--secondary-color);
   border: none;
   padding: 0.5rem;
   border-radius: 4px;
   cursor: pointer;
-  color: #222;
+  color: #000;
   display: flex;
   align-items: center;
+  transition: background-color 0.3s;
+}
+
+#navbar button:hover {
+  filter: brightness(0.8);
 }

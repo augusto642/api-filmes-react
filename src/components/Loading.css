@@ -1,16 +1,15 @@
-/* src/components/Loading.css */
 .loading-container {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   height: 50vh;
-  color: #f7d354;
+  color: var(--primary-color);
 }
 
 .loader {
-  border: 8px solid #f3f3f3;
-  border-top: 8px solid #f7d354;
+  border: 8px solid var(--secondary-color);
+  border-top: 8px solid var(--primary-color);
   border-radius: 50%;
   width: 60px;
   height: 60px;

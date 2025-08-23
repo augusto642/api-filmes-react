@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { BiCameraMovie, BiSearchAlt2 } from "react-icons/bi";
 import { Link, useNavigate } from "react-router-dom";
+import { FaHeart } from "react-icons/fa";
 
 import "./Navbar.css";
 
@@ -10,9 +11,7 @@ const Navbar = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-
     if (!search) return;
-
     navigate(`/search?q=${search}`, { replace: true });
     setSearch("");
   };
@@ -21,20 +20,27 @@ const Navbar = () => {
     <nav id="navbar">
       <h2>
         <Link to="/">
-          <BiCameraMovie /> MoviesLib
+          <BiCameraMovie /> Filmes React
         </Link>
       </h2>
-      <form onSubmit={handleSubmit}>
-        <input
-          type="text"
-          placeholder="Busque um filme"
-          onChange={(e) => setSearch(e.target.value)}
-          value={search}
-        />
-        <button type="submit">
-          <BiSearchAlt2 />
-        </button>
-      </form>
+      
+      
+      <div style={{ display: 'flex', alignItems: 'center' }}>
+        <Link to="/favorites" style={{ marginRight: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+          <FaHeart /> Favoritos
+        </Link>
+        <form onSubmit={handleSubmit}>
+          <input
+            type="text"
+            placeholder="Busque um filme"
+            onChange={(e) => setSearch(e.target.value)}
+            value={search}
+          />
+          <button type="submit">
+            <BiSearchAlt2 />
+          </button>
+        </form>
+      </div>
     </nav>
   );
 };
