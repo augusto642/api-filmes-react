@@ -1,3 +1,8 @@
-.app-container {
+app-container {
   background-color: #000;
+}
+
+body {
+  background: #222;
+  color: #fff;
 }
